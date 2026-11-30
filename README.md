@@ -69,6 +69,18 @@ A local test bench for Oracle Simphony's ordering API. It walks a check from log
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [building-evals](https://github.com/sirk-code87/portfolio/tree/main/building-evals)
+How I test whether an AI tool that makes a judgement can be trusted, walked through the agent that decides whether a case study here can go public.
+
+<sub>Misses at most one in eight planted faults · a text-only checker misses about half · scoring checked by hand</sub>
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## [Product case studies](https://github.com/sirk-code87/portfolio/tree/main/product-case-studies)
