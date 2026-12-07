@@ -37,6 +37,8 @@ Tools I designed and shipped to unblock my teams, each written up with the decis
   One intake for about ten feedback sources, 96% accurate on hand-checked call notes. People confirm what they file; automated sources pass an AI judge and a trial run before anything reaches the roadmap.
 - **[AI workspace for product work](https://github.com/sirk-code87/portfolio/tree/main/pm-agent-os)**<br>
   Agents that read, draft and keep the record, with every outgoing message held for my approval, in daily use for nine months. The [reusable design behind it](https://github.com/sirk-code87/portfolio/tree/main/ai-product-blueprint) works with any AI agent.
+- **[Product work as reusable facts](https://github.com/sirk-code87/portfolio/tree/main/work-records)**<br>
+  Decisions, risks, open questions and work logs captured once, where the work happens, as small structured records. Project pages, steering pre-reads, AI agents and the weekly report to leadership all draw on the same facts, and none may claim more than the record says.
 - **[Testing whether an AI judge can be trusted](https://github.com/sirk-code87/portfolio/tree/main/building-evals)**<br>
   How I test an AI tool that makes a judgement, walked through the agent that decides whether a case study here can go public. It misses at most one in eight planted faults, where a checker reading the text alone misses about half.
 - **[Simphony ordering test bench](https://github.com/sirk-code87/simphony-sts-harness)**<br>
